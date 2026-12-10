@@ -1,23 +1,12 @@
 {
   "isSample": false,
-  "checkedAt": "2026-12-09T00:32:09.987Z",
+  "checkedAt": "2026-12-10T04:53:27.800Z",
   "stores": [
     {
       "id": "camino-alto",
       "name": "Safeway — Camino Alto (Mill Valley)",
       "address": "1 Camino Alto, Mill Valley, CA 94941",
       "deals": [
-        {
-          "id": "flyer-1056946557",
-          "brandId": "ben-jerrys",
-          "name": "Ben & Jerry's Ice Cream Pint. Ice Cream Bars 4-pack. Breyers 1.5-qt.",
-          "price": 3.99,
-          "regularPrice": 3.99,
-          "onSale": true,
-          "dealText": "Weekly ad price",
-          "validTo": "2026-12-08T23:59:59-05:00",
-          "image": "https://f.wishabi.net/page_items/441765047/1795589897/extra_large.jpg"
-        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
@@ -36,17 +25,6 @@
       "name": "Safeway — Strawberry Village (Mill Valley)",
       "address": "800 Redwood Hwy Frontage Rd #110, Mill Valley, CA 94941",
       "deals": [
-        {
-          "id": "flyer-1056946557",
-          "brandId": "ben-jerrys",
-          "name": "Ben & Jerry's Ice Cream Pint. Ice Cream Bars 4-pack. Breyers 1.5-qt.",
-          "price": 3.99,
-          "regularPrice": 3.99,
-          "onSale": true,
-          "dealText": "Weekly ad price",
-          "validTo": "2026-12-08T23:59:59-05:00",
-          "image": "https://f.wishabi.net/page_items/441765047/1795589897/extra_large.jpg"
-        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
