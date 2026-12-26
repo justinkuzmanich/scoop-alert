@@ -1,23 +1,12 @@
 {
   "isSample": false,
-  "checkedAt": "2026-12-25T19:33:49.128Z",
+  "checkedAt": "2026-12-26T18:38:18.121Z",
   "stores": [
     {
       "id": "camino-alto",
       "name": "Safeway — Camino Alto (Mill Valley)",
       "address": "1 Camino Alto, Mill Valley, CA 94941",
       "deals": [
-        {
-          "id": "flyer-1059890893",
-          "brandId": "haagen-dazs",
-          "name": "Häagen-Dazs Ice Cream 14-oz. Novelties 3-ct. Dreyer's 1.5-qt.",
-          "price": 2.99,
-          "regularPrice": 2.99,
-          "onSale": true,
-          "dealText": "Weekly ad price",
-          "validTo": "2026-12-25T23:59:59-05:00",
-          "image": "https://f.wishabi.net/page_items/442968298/1796779257/extra_large.jpg"
-        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
@@ -36,17 +25,6 @@
       "name": "Safeway — Strawberry Village (Mill Valley)",
       "address": "800 Redwood Hwy Frontage Rd #110, Mill Valley, CA 94941",
       "deals": [
-        {
-          "id": "flyer-1059890893",
-          "brandId": "haagen-dazs",
-          "name": "Häagen-Dazs Ice Cream 14-oz. Novelties 3-ct. Dreyer's 1.5-qt.",
-          "price": 2.99,
-          "regularPrice": 2.99,
-          "onSale": true,
-          "dealText": "Weekly ad price",
-          "validTo": "2026-12-25T23:59:59-05:00",
-          "image": "https://f.wishabi.net/page_items/442968298/1796779257/extra_large.jpg"
-        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
