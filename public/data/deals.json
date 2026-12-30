@@ -1,12 +1,23 @@
 {
   "isSample": false,
-  "checkedAt": "2026-12-29T21:03:00.732Z",
+  "checkedAt": "2026-12-30T23:40:29.167Z",
   "stores": [
     {
       "id": "camino-alto",
       "name": "Safeway — Camino Alto (Mill Valley)",
       "address": "1 Camino Alto, Mill Valley, CA 94941",
       "deals": [
+        {
+          "id": "flyer-1062974677",
+          "brandId": "ben-jerrys",
+          "name": "Ben & Jerry's Ice Cream Pint. Ice Cream Bars 4-pk. Yasso Novelties 4-ct. Signature SELECT® Ice Cream 1.5-qt.",
+          "price": 3.99,
+          "regularPrice": 3.99,
+          "onSale": true,
+          "dealText": "Weekly ad price",
+          "validTo": "2027-01-05T23:59:59-05:00",
+          "image": "https://f.wishabi.net/page_items/444418263/1797959575/extra_large.jpg"
+        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
@@ -25,6 +36,17 @@
       "name": "Safeway — Strawberry Village (Mill Valley)",
       "address": "800 Redwood Hwy Frontage Rd #110, Mill Valley, CA 94941",
       "deals": [
+        {
+          "id": "flyer-1062974677",
+          "brandId": "ben-jerrys",
+          "name": "Ben & Jerry's Ice Cream Pint. Ice Cream Bars 4-pk. Yasso Novelties 4-ct. Signature SELECT® Ice Cream 1.5-qt.",
+          "price": 3.99,
+          "regularPrice": 3.99,
+          "onSale": true,
+          "dealText": "Weekly ad price",
+          "validTo": "2027-01-05T23:59:59-05:00",
+          "image": "https://f.wishabi.net/page_items/444418263/1797959575/extra_large.jpg"
+        },
         {
           "id": "manual-h-agen-dazs-ice-cream-14-oz-buy-2",
           "brandId": "haagen-dazs",
